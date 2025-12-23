@@ -129,6 +129,26 @@ python3 istio-metrics-scraper.py \
   -o envoy_custom.csv
 ```
 
+### scoped to upstream cluster 
+
+* scoped to upstream cluster only eg. `*public-api*`
+```bash
+python3 istio-metrics-scraper.py \
+  -n service-oneview-api \
+  -m \
+    "cluster.*my-sevice*.*upstream_cx_connect_fail" \
+    "cluster.*my-sevice*.*upstream_cx_connect_timeout" \
+    "cluster.*my-sevice*.*upstream_cx_total" \
+    "cluster.*my-sevice*.*upstream_rq_total" \
+    "cluster.*my-sevice*.*upstream_rq_2xx" \
+    "cluster.*my-sevice*.*upstream_rq_503" \
+    "cluster.*my-sevice*.*upstream_rq_5xx" \
+    "cluster.*my-sevice*.*upstream_rq_timeout" \
+    http2.rx_reset http2.tx_reset ssl.connection_error \
+  --summary-rates \
+  -i 30 \
+  --outdir ./envoy_pod_stats
+```
 ---
 
 ## Metrics Collected & When to Use Them
