@@ -1,0 +1,109 @@
+############################
+# Python bytecode & caches
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+############################
+# Virtual environments
+############################
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+############################
+# Packaging / build
+############################
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+############################
+# PyInstaller
+############################
+*.manifest
+*.spec
+
+############################
+# Unit test / coverage
+############################
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+############################
+# Type checking
+############################
+.mypy_cache/
+.pyre/
+.pytype/
+
+############################
+# Jupyter
+############################
+.ipynb_checkpoints/
+
+############################
+# IDEs
+############################
+# IntelliJ / PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+.history/
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Logs & runtime
+############################
+*.log
+*.pid
+
+############################
+# Environment & secrets
+############################
+.env
+.env.*
+!.env.example
+
+############################
+# Dependency managers
+############################
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+############################
+# Static analysis / tools
+############################
+.ruff_cache/
+.cache/
+
